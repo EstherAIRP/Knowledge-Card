@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:04:34.956Z",
+  "generated_at": "2026-12-06T12:04:12.629Z",
   "provider": "local-transformers",
   "model": "Xenova/multilingual-e5-small",
   "card_count": 87,
